@@ -8,11 +8,11 @@ We combine software development, automation, and creative problem-solving to tur
 
 ## What We Do
 
-- **Software Development** — Custom software, web applications, and digital platforms built around real business needs.
-- **Sales Solutions** — Systems and tools designed to improve sales processes, customer management, and business operations.
-- **Custom Themes** — Clean, functional, and tailored themes for websites and digital platforms.
-- **Workflow Automation** — Automated business workflows using n8n and custom integrations to reduce repetitive work.
-- **Custom Solutions** — Technology built around unique challenges, requirements, and ideas.
+- **Software Development:** Custom software, web applications, and digital platforms built around real business needs.
+- **Sales Solutions:** Systems and tools designed to improve sales processes, customer management, and business operations.
+- **Custom Themes:** Clean, functional, and tailored themes for websites and digital platforms.
+- **Workflow Automation:** Automated business workflows using n8n and custom integrations to reduce repetitive work.
+- **Custom Solutions:** Technology built around unique challenges, requirements, and ideas.
 
 ## Our Approach
 
@@ -49,7 +49,7 @@ We welcome collaboration, feedback, and opportunities to build something useful 
 
 ## Connect With Us
 
-**SixSit — Technology built around your ideas.**
+**SixSit, Technology built around your ideas.**
 
 Website: [Your Website](https://sixsit.com)
 
